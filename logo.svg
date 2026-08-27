@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- 3D Metallic Gold Chrome Gradient -->
+    <linearGradient id="gold3d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE885" />
+      <stop offset="25%" stop-color="#F7B801" />
+      <stop offset="50%" stop-color="#FFFAAE" />
+      <stop offset="75%" stop-color="#C68A00" />
+      <stop offset="100%" stop-color="#7A5200" />
+    </linearGradient>
+
+    <!-- 3D Stadium Emerald Pitch Shield Background -->
+    <radialGradient id="shield3d" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#14523D" />
+      <stop offset="60%" stop-color="#08291E" />
+      <stop offset="100%" stop-color="#03120D" />
+    </radialGradient>
+
+    <!-- Hyper-Realistic 3D Leather Cricket Ball Spherical Shading -->
+    <radialGradient id="ball3d" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF7582" />
+      <stop offset="20%" stop-color="#E6001A" />
+      <stop offset="65%" stop-color="#99000F" />
+      <stop offset="90%" stop-color="#4A0007" />
+      <stop offset="100%" stop-color="#210003" />
+    </radialGradient>
+
+    <!-- Ball Specular Glare -->
+    <radialGradient id="ballGlare" cx="35%" cy="25%" r="35%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FFCCD1" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#E6001A" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- 3D Wood Grain Bat Willow Gradient -->
+    <linearGradient id="batWillow" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#FDF0D5" />
+      <stop offset="30%" stop-color="#EBD5B3" />
+      <stop offset="70%" stop-color="#C59B6C" />
+      <stop offset="100%" stop-color="#8C6239" />
+    </linearGradient>
+
+    <linearGradient id="batGrip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D3748" />
+      <stop offset="50%" stop-color="#1A202C" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    <!-- Neon Glow Effects -->
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Drop Shadow 3D Depth -->
+    <filter id="shadow3d" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="8" dy="14" stdDeviation="10" flood-color="#000000" flood-opacity="0.85" />
+    </filter>
+  </defs>
+
+  <!-- 3D Outer Badge Shield (Stadium Pitch Hex Shield) -->
+  <polygon points="250,20 440,90 440,320 250,470 60,320 60,90" fill="url(#shield3d)" stroke="url(#gold3d)" stroke-width="12" filter="url(#shadow3d)" />
+  <polygon points="250,38 422,102 422,310 250,448 78,310 78,102" fill="none" stroke="#F7B801" stroke-width="2" stroke-opacity="0.4" />
+
+  <!-- 3D Speed Drive Motion Rays -->
+  <path d="M 100 370 Q 250 120 410 180" fill="none" stroke="url(#gold3d)" stroke-width="14" stroke-linecap="round" opacity="0.3" filter="url(#neonGlow)" />
+  <path d="M 120 390 Q 260 150 390 210" fill="none" stroke="#FF7582" stroke-width="8" stroke-linecap="round" opacity="0.4" filter="url(#neonGlow)" />
+
+  <!-- 3D Realistic Cricket Bat (Dynamic Angle) -->
+  <g filter="url(#shadow3d)">
+    <!-- Bat Blade -->
+    <path d="M 140 400 L 295 195 Q 315 170 345 190 L 360 210 Q 340 240 315 220 L 160 425 Z" fill="url(#batWillow)" stroke="url(#gold3d)" stroke-width="3" />
+    <!-- Bat Edge Bevel Highlighting -->
+    <path d="M 140 400 L 295 195 L 305 205 L 150 410 Z" fill="#FFFFFF" opacity="0.3" />
+    <!-- Bat Colored Spine Graphic -->
+    <path d="M 180 370 L 285 220 L 295 230 L 190 380 Z" fill="#E6001A" opacity="0.7" />
+
+    <!-- Bat Rubber Grip -->
+    <path d="M 330 170 L 385 100 Q 395 90 410 110 L 355 180 Z" fill="url(#batGrip)" stroke="url(#gold3d)" stroke-width="2" />
+    <!-- Grip Texture Rings -->
+    <line x1="342" y1="155" x2="354" y2="170" stroke="#F7B801" stroke-width="2.5" />
+    <line x1="352" y1="142" x2="364" y2="157" stroke="#F7B801" stroke-width="2.5" />
+    <line x1="362" y1="129" x2="374" y2="144" stroke="#F7B801" stroke-width="2.5" />
+    <line x1="372" y1="116" x2="384" y2="131" stroke="#F7B801" stroke-width="2.5" />
+  </g>
+
+  <!-- Hyper-Realistic 3D Leather Cricket Ball -->
+  <g filter="url(#shadow3d)">
+    <!-- Ball Main Body -->
+    <circle cx="340" cy="300" r="75" fill="url(#ball3d)" filter="url(#neonGlow)" />
+
+    <!-- Realistic Curved Leather Seam Base -->
+    <path d="M 285 260 C 315 230 365 350 395 340" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+    <!-- Realistic Gold Thread Stitches -->
+    <path d="M 285 260 C 315 230 365 350 395 340" fill="none" stroke="#F7B801" stroke-width="4" stroke-dasharray="5,6" stroke-linecap="round" />
+    <path d="M 282 263 C 312 233 362 353 392 343" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2,8" />
+
+    <!-- 3D Spherical Glare Overlay -->
+    <circle cx="340" cy="300" r="75" fill="url(#ballGlare)" />
+  </g>
+
+  <!-- 3D Sparkling Gold Stars Accent -->
+  <path d="M 250 50 L 255 65 L 270 70 L 255 75 L 250 90 L 245 75 L 230 70 L 245 65 Z" fill="url(#gold3d)" filter="url(#neonGlow)" />
+  <path d="M 390 120 L 393 130 L 403 133 L 393 136 L 390 146 L 387 136 L 377 133 L 387 130 Z" fill="url(#gold3d)" opacity="0.8" />
+</svg>
